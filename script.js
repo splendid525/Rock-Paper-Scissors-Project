@@ -1,32 +1,25 @@
-let computerChoice
-
 function getComputerChoice(){
     let value = Math.random()
     console.log(value)
     if (value <= 0.3) {
-        computerChoice = 'paper'
-        return computerChoice
+        return 'paper'
     }
     else if (value > 0.3 && value < 0.6) {
-        computerChoice = 'scissors'
-        return computerChoice
+        return 'scissors'
     }
     else {
-        computerChoice = 'rock'
-        return computerChoice
+        return 'rock'
     }
 }
-getComputerChoice()
-console.log(computerChoice)
+console.log(getComputerChoice())
 
-let humanChoice
 
 function getHumanChoice() {
-    humanChoice = prompt('rock/paper/scissors').toLowerCase()
-    return humanChoice
+    return prompt('rock/paper/scissors').toLowerCase()
 }
-getHumanChoice()
-console.log(humanChoice)
+
+console.log(getHumanChoice())
 
 let humanScore = 0
 let computerScore = 0
+
